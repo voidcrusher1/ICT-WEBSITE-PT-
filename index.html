@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ICT Towards Innovation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="Untitled design (2).png" alt="Logo">
+            <span>ICT <span class="text-accent">INNOVATION</span></span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <i class="bi bi-list text-white fs-2"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
+                <li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
+                <li class="nav-item">
+                    <a class="nav-link fb-icon" href="https://www.facebook.com/PCUSHSTVLICT" target="_blank">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero show">
+    <div class="container">
+        <h1>ICT Towards Innovation</h1>
+        <p>Empowering the next generation of digital leaders through technical expertise and creative excellence.</p>
+        <a href="#about" class="btn btn-premium">Explore Strand</a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="row justify-content-center text-center">
+            <div class="col-md-8">
+                <h2 class="section-title">The ICT Strand</h2>
+                <p class="lead-text">
+                    We equip students with technical expertise in programming, computer system servicing and digital innovation. Through hands-on training, students develop industry-ready skills for the modern world.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="highlights">
+    <div class="container">
+        <h2 class="text-center section-title">SHS Intramurals Highlights</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-img-wrapper">
+                        <img src="TVL12 3RD PLACE.jpg" class="card-img-top" alt="3rd Place">
+                    </div>
+                    <div class="card-body p-4">
+                        <h5 class="card-title">Overall 3rd Place</h5>
+                        <p class="card-text">A testament to the resilience and competitive spirit of TVL-Sports 12 during the SHS Intramurals.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-img-wrapper">
+                        <img src="TVL 12 BBAL GOLD.jpg" class="card-img-top" alt="Gold">
+                    </div>
+                    <div class="card-body p-4">
+                        <h5 class="card-title">Basketball Men’s Gold</h5>
+                        <p class="card-text">Dominating the court through disciplined execution and exceptional teamwork in the finals.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-img-wrapper">
+                        <img src="TVL12 BENCH YELL 1ST RUNNER UP.jpg" class="card-img-top" alt="Runner Up">
+                    </div>
+                    <div class="card-body p-4">
+                        <h5 class="card-title">Bench Yell Excellence</h5>
+                        <p class="card-text">Secured 1st Runner-Up with a score of 93.33, proving our energy and school spirit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="video">
+    <div class="container text-center">
+        <h2 class="section-title">Watch the Highlights</h2>
+        <div class="video-wrapper mx-auto">
+            <div class="ratio ratio-16x9">
+               <iframe 
+    src="https://www.youtube.com/watch?v=2tTkI6BBtA0" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+</iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <p class="footer-info">Contact us: admission.pcucavite@pcu.edu.ph | (046) 416 3705</p>
+        <p>
+            
+            
+        </p>
+        <div class="footer-divider"></div>
+        <p class="copyright">© 2026 ICT Towards Innovation</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    const sections = document.querySelectorAll("section");
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add("show");
+            }
+        });
+    }, { threshold: 0.1 });
+
+    sections.forEach(section => { observer.observe(section); });
+</script>
+
+</body>
+</html>
